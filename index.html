@@ -34,8 +34,8 @@ footer{background:var(--navy);color:#cfd5e2;padding:46px 0;text-align:center;fon
 .show{grid-template-columns:repeat(3,1fr)}
 @media(max-width:780px){.menu a{display:none}.menu a.cta{display:inline-block;margin:0}.hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:28px}.hero h1{font-size:32px}
 section{padding:56px 0}h2{font-size:27px}.fit{grid-template-columns:1fr 1fr}.show,.songs,.ul,.ch{grid-template-columns:1fr}.stat{grid-template-columns:1fr}.stat b{font-size:24px}.tl li{grid-template-columns:1fr;gap:0}.tl li.next{margin-left:-6px}.song{grid-template-columns:110px 1fr}.song img{width:110px;height:110px}.step{grid-template-columns:44px 1fr}.step a,.step em{grid-column:2}}
-</style></head><body>
-<div class="top"><div class="wrap"><a class="logo" href="#">낭만듬직이<b>.</b></a><div class="menu"><a href="#fit">찾아가는 연주</a><a href="#steps">발자취</a><a href="#live">라이브</a><a href="#songs">노래</a><a href="#with">함께하기</a><a class="cta" href="#with">연주 부탁하기</a></div></div></div>
+.shop{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.shop .item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.shop img{width:100%;aspect-ratio:4/3;object-fit:cover}.shop .noimg{aspect-ratio:4/3;background:var(--navy);display:flex;align-items:center;justify-content:center;text-align:center}.shop .noimg span{color:#fff;font-size:30px;font-weight:800;line-height:1.3;border-bottom:4px solid var(--coral);padding-bottom:6px}.shop .in{padding:16px 18px;flex:1;display:flex;flex-direction:column}.shop b{font-size:18px}.shop p{margin:6px 0 14px;font-size:14px;color:var(--sub);flex:1}.shop a{display:block;text-align:center;padding:11px;border-radius:8px;background:var(--navy);color:#fff;font-weight:700;font-size:15px}.shopnote{margin-top:18px;font-size:14px;color:var(--sub)}@media(max-width:780px){.shop{grid-template-columns:1fr}}</style></head><body>
+<div class="top"><div class="wrap"><a class="logo" href="#">낭만듬직이<b>.</b></a><div class="menu"><a href="#fit">찾아가는 연주</a><a href="#steps">발자취</a><a href="#live">라이브</a><a href="#songs">노래</a><a href="#shop">낭만상점</a><a href="#with">함께하기</a><a class="cta" href="#with">연주 부탁하기</a></div></div></div>
 
 <div class="hero"><div class="wrap">
 <div class="pic"><img src="봉사1.jpg" alt="주간보호센터에서 색소폰을 연주하는 낭만듬직이"></div>
@@ -103,6 +103,16 @@ section{padding:56px 0}h2{font-size:27px}.fit{grid-template-columns:1fr 1fr}.sho
 <a class="song" href="https://www.youtube.com/watch?v=V3erS9oge3o"><img src="song1.jpg" alt="행운아 내게 오너라"><div><b>행운아 내게 오너라</b><p>꼬인 일 술술 풀리게 하고, 웃을 일 하나만 가져오너라</p><em>유튜브에서 듣기 ↗</em></div></a>
 <a class="song" href="https://youtu.be/yAgIS4Rd6Ro"><img src="song2.jpg" alt="줄 수 있는 것"><div><b>줄 수 있는 것</b><p>나의 모든 것을 줄 수 있는 것, 그게 바로 사랑이라네</p><em>유튜브에서 듣기 ↗</em></div></a>
 </div></div></section>
+
+<section id="shop"><div class="wrap">
+<span class="tag">낭만상점</span><h2>믿을 수 있는 먹거리, 생산자와 바로</h2><p class="lead">낭만상점은 낭만듬직이 지인분들이 정성껏 기른 상품을 생산자와 직접 이어 드리고, 믿고 권할 수 있는 가게를 소개합니다.</p>
+<div class="shop">
+<div class="item"><img src="shop_rice.jpg" alt="당진 해오름 향미"><div class="in"><b>당진 해오름 향미</b><p>충남 당진에서 온 쌀, 생산자 직거래</p><a href="https://script.google.com/macros/s/AKfycbwkuQNBUAiJzuwZ0f-c7ptsn_6FJ2_z5V2x8wSHsk64666JwA5NZ9yoQNi3W6EVWaTA/exec?p=hyangmi">생산자에게 전화하기</a></div></div>
+<div class="item"><img src="shop_kkul.jpg" alt="산골 토종꿀"><div class="in"><b>산골 토종꿀</b><p>벌통에서 직접 따낸 국내산 토종꿀, 한정 판매</p><a href="https://script.google.com/macros/s/AKfycbwkuQNBUAiJzuwZ0f-c7ptsn_6FJ2_z5V2x8wSHsk64666JwA5NZ9yoQNi3W6EVWaTA/exec?p=kkul">생산자에게 전화하기</a></div></div>
+<div class="item"><div class="noimg"><span>아임큐<br>원닭몰</span></div><div class="in"><b>아임큐 원닭몰</b><p>낭만상점이 소개하는 가게 — 국내산 닭다리 숯불 닭갈비</p><a href="https://script.google.com/macros/s/AKfycbwkuQNBUAiJzuwZ0f-c7ptsn_6FJ2_z5V2x8wSHsk64666JwA5NZ9yoQNi3W6EVWaTA/exec?p=onedak">가게 바로 가기</a></div></div>
+</div>
+<p class="shopnote">💬 향미·토종꿀은 전화하실 때 "낭만상점 보고 전화드렸어요", 원닭몰은 주문하실 때 "낭만상점 보고 왔어요"라고 남겨 주세요.<br>※ 낭만듬직이는 소개만 합니다. 주문·결제·배송은 생산자·가게와 직접 해 주세요.</p>
+</div></section>
 
 <section id="with"><div class="wrap">
 <span class="tag">함께하기</span><h2>함께하는 방법</h2><p class="lead">가볍게 라이브에서 만나는 것부터, 우리 기관에 연주를 부탁하는 것까지.</p>
