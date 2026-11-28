@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>낭만듬직이 — 하루 끝에 따뜻한 위로를 전하는 사람</title>
+<meta name="description" content="하루 끝에 색소폰 한 곡으로 따뜻한 위로를 전하는 낭만듬직이입니다. 주간보호센터·요양원·어르신 유치원 색소폰 연주, 매일 저녁 7시 틱톡 라이브, 낭만듬직이 AI곡.">
+<style>
+:root{--bg:#fffaf3;--peach:#fde9df;--coral:#ec6446;--navy:#1f2a44;--sub:#5d6475;--line:#eadfd3}
+html,body{overflow-x:hidden}*{box-sizing:border-box;min-width:0}
+body{margin:0;font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--navy);background:var(--bg);line-height:1.75;word-break:keep-all}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+.top{position:sticky;top:0;z-index:9;background:rgba(255,250,243,.95);border-bottom:1px solid var(--line)}.top .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-weight:800;font-size:19px}.logo b{color:var(--coral)}.menu a{margin-left:22px;font-size:15px;color:var(--sub)}.menu a.cta{background:var(--coral);color:#fff;padding:8px 16px;border-radius:6px;margin-left:26px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero .pic{border-radius:14px;overflow:hidden;aspect-ratio:4/5}.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.tag{display:inline-block;background:var(--peach);color:var(--coral);font-weight:700;font-size:14px;padding:6px 12px;border-radius:30px}
+.hero h1{font-size:46px;line-height:1.3;margin:18px 0 0;letter-spacing:-1.5px}.hero h1 span{color:var(--coral)}
+.hero p{font-size:18px;color:var(--sub);margin:18px 0 28px}
+.go{display:flex;flex-direction:column;gap:10px;max-width:440px}.go a{display:flex;justify-content:space-between;padding:15px 18px;border-radius:8px;font-weight:700;border:1.5px solid var(--navy)}.go a.main{background:var(--navy);color:#fff}.go a i{font-style:normal;color:var(--coral)}
+.places{background:var(--navy);color:#fff;overflow:hidden;padding:20px 0}.places .lab{font-size:13px;color:#f8b9a8;text-align:center;margin-bottom:8px}
+.track{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:roll 28s linear infinite;font-size:19px;font-weight:700}.track span:before{content:"♪ ";color:var(--coral)}
+@keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:80px 0}section.soft{background:var(--peach)}
+h2{font-size:34px;margin:8px 0 10px;letter-spacing:-1px}.lead{color:var(--sub);font-size:17px;margin:0 0 34px}
+.fit{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.fit div{background:#fff;border-radius:10px;padding:22px 18px;border:1px solid var(--line)}.fit b{display:block;font-size:19px;margin-bottom:4px}.fit span{color:var(--sub);font-size:15px}
+.show{display:grid;grid-template-columns:1fr 1fr;gap:20px}.show figure{margin:0;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.show img{width:100%;aspect-ratio:4/3;object-fit:cover}.show figcaption{padding:14px 18px;font-size:15px;color:var(--sub)}.show figcaption b{color:var(--navy);display:block;font-size:17px}
+.ul{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.ul li{background:#fff;border-radius:10px;padding:18px;border-left:4px solid var(--coral)}.ul b{display:block}.ul span{font-size:14px;color:var(--sub)}
+.songs{display:grid;grid-template-columns:1fr 1fr;gap:20px}.song{display:grid;grid-template-columns:150px 1fr;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.song img{width:150px;height:150px;object-fit:cover}.song div{padding:16px 18px}.song b{font-size:19px;display:block}.song p{margin:4px 0 8px;font-size:14px;color:var(--sub)}.song em{font-style:normal;color:var(--coral);font-weight:700;font-size:14px}
+.steps{display:grid;gap:12px}.step{display:grid;grid-template-columns:60px 1fr auto;gap:16px;align-items:center;background:#fff;border-radius:10px;padding:18px 20px;border:1px solid var(--line)}.step .n{width:44px;height:44px;border-radius:50%;background:var(--coral);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}.step b{font-size:18px}.step p{margin:2px 0 0;color:var(--sub);font-size:15px}.step a,.step em{font-size:14px;font-weight:700;color:var(--coral);font-style:normal;white-space:nowrap}.step em{color:#a3a3a3}
+.ch{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.ch a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;justify-content:space-between;font-weight:700}.ch a span{color:var(--sub);font-weight:400;font-size:14px}
+footer{background:var(--navy);color:#cfd5e2;padding:46px 0;text-align:center;font-size:15px}footer b{color:#fff;font-size:20px;display:block;margin-bottom:6px}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 30px}.stat div{background:#fff;border-radius:10px;padding:20px;border:1px solid var(--line);text-align:center}.stat b{display:block;font-size:28px;color:var(--coral);letter-spacing:-.5px}.stat span{font-size:14px;color:var(--sub)}
+.tl{list-style:none;margin:0 0 34px;padding:0 0 0 22px;border-left:3px solid #f3b9a6}.tl li{position:relative;display:grid;grid-template-columns:160px 1fr;gap:14px;padding:11px 0}.tl li:before{content:"";position:absolute;left:-31px;top:19px;width:15px;height:15px;border-radius:50%;background:var(--coral);border:3px solid var(--peach)}
+.tl time{font-weight:700;color:var(--coral);font-size:15px;padding-top:2px}.tl b{display:block;font-size:17px}.tl span{font-size:15px;color:var(--sub)}
+.tl li.next{background:#fff;border:2px dashed var(--navy);border-radius:10px;padding:14px 16px;margin-top:8px}.tl li.next:before{background:#fff;border:3px solid var(--navy);left:-33px;top:23px}.tl li.next time{color:var(--navy)}.tl li.next em{font-style:normal;font-size:13px;background:var(--navy);color:#fff;padding:3px 10px;border-radius:20px;margin-left:6px;vertical-align:2px}
+.show{grid-template-columns:repeat(3,1fr)}
+@media(max-width:780px){.menu a{display:none}.menu a.cta{display:inline-block;margin:0}.hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:28px}.hero h1{font-size:32px}
+section{padding:56px 0}h2{font-size:27px}.fit{grid-template-columns:1fr 1fr}.show,.songs,.ul,.ch{grid-template-columns:1fr}.stat{grid-template-columns:1fr}.stat b{font-size:24px}.tl li{grid-template-columns:1fr;gap:0}.tl li.next{margin-left:-6px}.song{grid-template-columns:110px 1fr}.song img{width:110px;height:110px}.step{grid-template-columns:44px 1fr}.step a,.step em{grid-column:2}}
+</style></head><body>
+<div class="top"><div class="wrap"><a class="logo" href="#">낭만듬직이<b>.</b></a><div class="menu"><a href="#fit">찾아가는 연주</a><a href="#steps">발자취</a><a href="#live">라이브</a><a href="#songs">노래</a><a href="#with">함께하기</a><a class="cta" href="#with">연주 부탁하기</a></div></div></div>
+
+<div class="hero"><div class="wrap">
+<div class="pic"><img src="봉사1.jpg" alt="주간보호센터에서 색소폰을 연주하는 낭만듬직이"></div>
+<div>
+<span class="tag">낭만듬직이 · 하루 끝에 따뜻한 위로를 전하는 사람</span>
+<h1>색소폰 소리에<br><span>박수가 절로</span><br>나는 시간</h1>
+<p>하루 끝에 색소폰 한 곡으로 따뜻한 위로를 전하는 낭만듬직이입니다.<br>주간보호센터·요양원·어르신 유치원으로 찾아가 연주합니다.</p>
+<div class="go">
+<a class="main" href="#with">연주 부탁하는 방법 <i>↓</i></a>
+<a href="https://www.tiktok.com/@31742439lkn">매일 저녁 7시 틱톡 라이브 <i>↗</i></a>
+<a href="https://www.youtube.com/@nangmandeumjik">낭만듬직이 AI곡 듣기 <i>↗</i></a>
+</div></div></div></div>
+
+<div class="places"><div class="lab">함께한 곳</div><div class="track">
+<span>다함께 주간보호센터</span><span>심청이 효 재가복지센터</span><span>성경샘 주간보호센터</span><span>완주 효사랑 어르신 유치원</span><span>논산 로뎀요양원</span>
+<span>다함께 주간보호센터</span><span>심청이 효 재가복지센터</span><span>성경샘 주간보호센터</span><span>완주 효사랑 어르신 유치원</span><span>논산 로뎀요양원</span>
+</div></div>
+
+<section id="fit"><div class="wrap">
+<span class="tag">찾아가는 연주</span><h2>이런 곳에 맞습니다</h2><p class="lead">어르신들이 함께 박수 치고 노래하는 시간을 만들고 싶은 곳이라면 어디든 찾아갑니다.</p>
+<div class="fit">
+<div><b>주간보호센터</b><span>어르신 유치원 · 오후 프로그램</span></div>
+<div><b>요양원</b><span>어르신 위문·행사</span></div>
+<div><b>재가복지센터</b><span>어르신 모임 시간</span></div>
+<div><b>주민센터</b><span>마을 어르신 모임</span></div>
+</div></div></section>
+
+<section id="steps" class="soft"><div class="wrap">
+<span class="tag">봉사연주 발자취</span><h2>5월부터 다섯 기관, 아홉 번</h2><p class="lead">처음 하는 거라 많이 겁도 났던 첫 연주부터, 다시 불러 주신 앙코르까지. 반주기와 스피커를 들고 찾아가 어르신들과 함께했습니다. 사진 속 어르신들 얼굴은 흐리게 가렸습니다.</p>
+<div class="stat"><div><b>2026년 5월</b><span>첫 단독 연주</span></div><div><b>다섯 기관</b><span>요양원 · 주간보호 · 재가복지</span></div><div><b>아홉 번</b><span>12월 19일이면 열 번째</span></div></div>
+<ol class="tl">
+<li><time>2026. 5. 14 (목)</time><div><b>논산 로뎀요양원</b><span>첫 단독 연주 · “처음 하는 거라 많이 겁도 나지만 그냥 도전해 보기로”</span></div></li>
+<li><time>2026. 5. 23 (토)</time><div><b>완주 효사랑 어르신 유치원</b><span>초청공연 · “함께해 주셔서 감사합니다”</span></div></li>
+<li><time>2026. 7. 3 (금)</time><div><b>완주 효사랑 어르신 유치원</b><span>「앙코르」 다시 불러 주셨어요 · “함께할 수 있어 행복한 시간이었습니다”</span></div></li>
+<li><time>2026. 8. 4 (화)</time><div><b>성경샘 주간보호센터</b><span>「또 왔다!」 고산에서의 세 번째 연주</span></div></li>
+<li><time>2026. 9. 10 (목)</time><div><b>심청이 효 재가복지센터</b></div></li>
+<li><time>2026. 10. 10 (토)</time><div><b>심청이 효 재가복지센터</b></div></li>
+<li><time>2026. 10. 22 (목)</time><div><b>심청이 효 재가복지센터</b></div></li>
+<li><time>2026. 11. 18 (수)</time><div><b>다함께 주간보호센터</b><span>박수, 노래, 어깨춤까지 함께</span></div></li>
+<li><time>2026. 11. 21 (토)</time><div><b>심청이 효 재가복지센터</b><span>네 번째 만남 · 어르신 노래에 색소폰 반주</span></div></li>
+<li class="next"><time>2026. 12. 19 (토)</time><div><b>심청이 효 재가복지센터 <em>다가오는 연주</em></b><span>오후 2시 · 열 번째 연주(예정)</span></div></li>
+</ol>
+<div class="show">
+<figure><img src="발자취_로뎀.jpg" alt="논산 로뎀요양원 연주"><figcaption><b>논산 로뎀요양원</b>2026년 5월 14일 · 첫 단독 연주</figcaption></figure>
+<figure><img src="발자취_효사랑.jpg" alt="완주 효사랑 어르신 유치원 연주"><figcaption><b>완주 효사랑 어르신 유치원</b>2026년 5월 23일 · 초청공연</figcaption></figure>
+<figure><img src="발자취_효사랑앙코르_v2.jpg" alt="완주 효사랑 어르신 유치원 앙코르 공연 포스터"><figcaption><b>완주 효사랑 어르신 유치원</b>2026년 7월 3일 · 「앙코르」 포스터</figcaption></figure>
+<figure><img src="발자취_성경샘_v2.jpg" alt="성경샘 주간보호센터 공연 포스터"><figcaption><b>성경샘 주간보호센터</b>2026년 8월 4일 · 「또 왔다!」 포스터</figcaption></figure>
+<figure><img src="봉사3.jpg" alt="다함께 주간보호센터 연주"><figcaption><b>다함께 주간보호센터</b>2026년 11월 18일 · 박수, 노래, 어깨춤까지 함께</figcaption></figure>
+<figure><img src="봉사2.jpg" alt="심청이 효 재가복지센터 연주"><figcaption><b>심청이 효 재가복지센터</b>2026년 9월부터 네 번 · 어르신 노래에 색소폰 반주</figcaption></figure>
+</div>
+<ul class="ul">
+<li><b>색소폰 연주</b><span>어르신들이 아시는 노래를 색소폰으로</span></li>
+<li><b>함께 부르기</b><span>마이크 잡고 한 곡, 어르신 노래에 반주</span></li>
+<li><b>박수·어깨춤</b><span>손뼉 맞춰 다 함께</span></li>
+</ul></div></section>
+
+<section id="live"><div class="wrap">
+<span class="tag">매일 라이브</span><h2>240일 넘게, 매일 저녁 7시</h2><p class="lead">틱톡 라이브에서 신청곡을 받아 색소폰으로 연주합니다. 모르는 곡을 신청받아도 반주기를 보며 즉석에서 도전합니다. 청음 훈련 30일 챌린지도 완주했습니다.</p>
+<div class="go" style="max-width:360px"><a class="main" href="https://www.tiktok.com/@31742439lkn">오늘 저녁 라이브 보러 가기 <i>↗</i></a></div>
+</div></section>
+
+<section id="songs" class="soft"><div class="wrap">
+<span class="tag">낭만듬직이 AI곡</span><h2>지친 마음에 건네는 노래</h2><p class="lead">노래 전체는 유튜브에서 들으실 수 있습니다.</p>
+<div class="songs">
+<a class="song" href="https://www.youtube.com/watch?v=V3erS9oge3o"><img src="song1.jpg" alt="행운아 내게 오너라"><div><b>행운아 내게 오너라</b><p>꼬인 일 술술 풀리게 하고, 웃을 일 하나만 가져오너라</p><em>유튜브에서 듣기 ↗</em></div></a>
+<a class="song" href="https://youtu.be/yAgIS4Rd6Ro"><img src="song2.jpg" alt="줄 수 있는 것"><div><b>줄 수 있는 것</b><p>나의 모든 것을 줄 수 있는 것, 그게 바로 사랑이라네</p><em>유튜브에서 듣기 ↗</em></div></a>
+</div></div></section>
+
+<section id="with"><div class="wrap">
+<span class="tag">함께하기</span><h2>함께하는 방법</h2><p class="lead">가볍게 라이브에서 만나는 것부터, 우리 기관에 연주를 부탁하는 것까지.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><div><b>라이브에서 신청곡 남기기</b><p>매일 저녁 7시 틱톡 라이브 채팅에 듣고 싶은 곡 이름을 남겨 주세요.</p></div><a href="https://www.tiktok.com/@31742439lkn">틱톡 ↗</a></div>
+<div class="step"><div class="n">2</div><div><b>청음 훈련 함께하기 (시즌2)</b><p>하루 30분, 30일 동안 귀를 여는 챌린지. 무료·10명, 11월 30일까지 모집, 12월 1일 시작.</p></div><a href="https://blog.naver.com/leekangnam7/224490328063">안내 ↗</a></div>
+<div class="step"><div class="n">3</div><div><b>우리 기관에 연주 부탁하기</b><p>주간보호센터·요양원·어르신 유치원·주민센터의 어르신 프로그램에 찾아가는 색소폰 연주.</p></div><em>문의 방법 준비 중</em></div>
+</div></div></section>
+
+<section class="soft"><div class="wrap">
+<span class="tag">채널</span><h2>읽고, 보고, 듣기</h2>
+<div class="ch">
+<a href="https://www.tiktok.com/@31742439lkn">틱톡 <span>매일 저녁 7시 ↗</span></a>
+<a href="https://www.youtube.com/@nangmandeumjik">유튜브 <span>AI곡·연주 ↗</span></a>
+<a href="https://blog.naver.com/leekangnam7">네이버 블로그 <span>기록 ↗</span></a>
+<a href="https://brunch.co.kr/@b47cf4fff8924af">브런치 <span>하루 이야기 ↗</span></a>
+<a href="https://www.instagram.com/leekangnam7/">인스타그램 <span>↗</span></a>
+<a href="https://www.facebook.com/igangnam.806728/">페이스북 <span>↗</span></a>
+</div></div></section>
+
+<footer><div class="wrap"><b>낭만듬직이</b>하루 끝에 색소폰 한 곡으로 따뜻한 위로를 전하는 낭만듬직이입니다.</div></footer>
+</body></html>
